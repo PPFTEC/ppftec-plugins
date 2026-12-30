@@ -28,7 +28,7 @@ Invoices can contain personal and commercial data: ask before sending real invoi
 The first `validate_einvoice` or `convert_invoice` call after an idle period is slow while the validator starts (measured 2 minutes 13 seconds on 20 November 2026). Tell the user this is normal. If it is still starting, the tool says to retry in about a minute and nothing is counted. The other three tools answer within seconds.
 
 ## Sign-in
-`explain_validation_rule` and `list_supported_formats` work without an account. `validate_einvoice`, `convert_invoice` and `lookup_einvoice_mandate` need a free account: Claude shows a sign-in step when one of them is called. Free use has monthly and daily limits; pass on any limit message.
+`explain_validation_rule` and `list_supported_formats` work without an account. `validate_einvoice`, `convert_invoice` and `lookup_einvoice_mandate` need an account: Claude shows a sign-in step when one of them is called. Each account has one free period of 5 files within 7 days; after that a paid plan is needed. Pass on any limit message.
 
 Full documentation: https://normbeleg.ppftec.com/mcp-docs
 
